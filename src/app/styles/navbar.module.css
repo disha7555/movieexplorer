@@ -1,0 +1,26 @@
+.head{
+   
+    padding: 3px;
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    box-shadow: 5px 10px 18px whitesmoke;
+    padding-bottom: 5px;
+}
+.navbar_links{
+    padding-right: 25px;
+    display:flex;
+    gap: 70px;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+}
+.links:hover{
+ color:#63589f;
+}
+
+.links{
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+}

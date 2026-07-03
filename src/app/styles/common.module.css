@@ -1,0 +1,79 @@
+.common_section{
+  background-color: #cccccc;
+  height: 700px;;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+.heading{
+    position:absolute;
+    padding-top: 50px;
+    font-size: 50px;
+    font-family: 'Poppins', sans-serif;
+    color: black;
+    font-weight: bold;
+     width:inherit;
+}
+
+.subtitle{
+    position:absolute;
+    padding-top: 150px;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    color: black;
+    width:inherit;
+}
+
+.common_content{
+    padding-top: 100px;
+    padding-left: 200px;
+    width:700px;
+}
+
+.explore_btn{
+    margin-top: 260px;
+    position: absolute;
+    padding:6px 15px;
+    background-color: black;
+    color: white;
+    border-radius: 17px;
+}
+
+.home_btn{
+    margin-top: 160px;
+    position: absolute;
+    padding:6px 15px;
+    background-color: black;
+    color: white;
+    border-radius: 17px;
+}
+.container{
+    display:flex;
+    flex-direction:row;
+}
+
+/*waves effect */
+.custom-shape-divider-bottom-1681647578 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+    
+}
+
+.custom-shape-divider-bottom-1681647578 svg {
+    position: relative;
+    display: block;
+    /* width: 100%; */
+    height: 150px;
+    margin-bottom: -2px;
+}
+
+.custom-shape-divider-bottom-1681647578 .shape-fill {
+    fill: #FFFFFF;
+}
+
